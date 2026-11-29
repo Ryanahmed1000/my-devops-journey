@@ -30,4 +30,5 @@ When creating a new note, you can use this structure:
 
 - [Troubleshooting Docker permissions](troubleshooting-docker-permissions.md)
 - [Troubleshooting AWS cli instillation](troubleshooting-aws-cli-install.md)
-
+- [Linux Basics]
+(linux-basics.md)
