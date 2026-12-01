@@ -10,19 +10,21 @@
 
 `pwd` - Means `Print Working Directory`, which shows you the current directory you are working within.
 
-`cd` - `Current directory` - `cd .` Shows the current directory you are inside, `cd ..` moves up one level within the directory.
+`cd` - `Change directory` - Example: `cd ..` moves up one level in the path of the directory, therefore changing the current directory.
 
 `ls` - Command that lists the contents of the current directory.
 
 `-l` - A more comprehensive/detailed list including whether its a socket `s`, folder `d` or file `-`, owner, group and everyone else and their permissions.
 
-`a` - List all hidden files (files that start with `.` and `..`.)
+`-a` - List all hidden files (including files that start with `.` and `..`.)
 
 `-A` - List almost all files, do not ignore hidden files that start with `.` and `..`. Only ignore `.` and `..`.
 
 `.` - Represents the current folder.
 
-`..` - Represent the folder one lever up.
+`..` - Represents moving one level up in the path of a folder.
+
+`~` - Represents moving one level down in the path of a folder.
 
 `|` - Send one command output into the next, example `ls -a | wc -l`
 
@@ -38,7 +40,9 @@
 
 `Flag` - Represented by `-` preceding a letter, changes the action of a command. 
 
-`Argument` - Represents a path
+`Argument` - Is what the command in combination with a flag is tasked to do.
+
+`->` - Is an arrow. that links mutltiple folder together. 
 
 ## Examples
 
