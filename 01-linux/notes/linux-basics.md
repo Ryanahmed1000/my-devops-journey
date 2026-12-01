@@ -14,7 +14,7 @@
 
 `ls` - Command that lists the contents of the current directory.
 
-`-l` - A more comprehensive/detailed list including whether its a socket `s`, folder `d` or file `-`, owner, group and everyone else and their permissions.
+`-l` - A more comprehensive/detailed list including whether its a socket `s`, folder `d`, file `-` or link `l`, also including what the owner, group and everyone else are and their permissions.
 
 `-a` - List all hidden files (including files that start with `.` and `..`.)
 
@@ -38,11 +38,11 @@
 
 `Command` - Is an action.
 
-`Flag` - Represented by `-` preceding a letter, changes the action of a command. 
+`Flag` - Represented by `-` preceding a letter, changes the action of a command.
 
 `Argument` - Is what the command in combination with a flag is tasked to do.
 
-`->` - Is an arrow. that links mutltiple folder together. 
+`->` - Is an arrow. that links multiple folder together.
 
 ## Examples
 
