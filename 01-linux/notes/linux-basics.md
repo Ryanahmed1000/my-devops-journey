@@ -12,6 +12,8 @@
 
 `cd` - `Change directory` - Example: `cd ..` moves up one level in the path of the directory, therefore changing the current directory.
 
+`~` - Takes you back to the home folder regardless of wherever or whatever directory you are currently inside.
+
 `ls` - Command that lists the contents of the current directory.
 
 `-l` - A more comprehensive/detailed list including whether its a socket `s`, folder `d`, file `-` or link `l`, also including what the owner, group and everyone else are and their permissions.
@@ -23,8 +25,6 @@
 `.` - Represents the current folder.
 
 `..` - Represents moving one level up in the path of a folder.
-
-`~` - Represents moving one level down in the path of a folder.
 
 `|` - Send one command output into the next, example `ls -a | wc -l`
 
@@ -40,9 +40,9 @@
 
 `Flag` - Represented by `-` preceding a letter, changes the action of a command.
 
-`Argument` - Is what the command in combination with a flag is tasked to do.
+`Argument` - What the command works on: its target.
 
-`->` - Is an arrow. that links multiple folder together.
+`->` - The arrow links a shortcut inside a folder to the real location of the file/folder/programme.
 
 ## Examples
 
