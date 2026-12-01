@@ -10,15 +10,35 @@
 
 `pwd` - Means `Print Working Directory`, which shows you the current directory you are working within.
 
+`cd` - `Current directory` - `cd .` Shows the current directory you are inside, `cd ..` moves up one level within the directory.
+
 `ls` - Command that lists the contents of the current directory.
 
-`-l` - A more comprehensive/detailed list.
+`-l` - A more comprehensive/detailed list including whether its a socket `s`, folder `d` or file `-`, owner, group and everyone else and their permissions.
 
-`a` - List all regardless of `.` and `..`.
+`a` - List all hidden files (files that start with `.` and `..`.)
 
-`-A` - List almost all, excluding `.` and `..`.
+`-A` - List almost all files, do not ignore hidden files that start with `.` and `..`. Only ignore `.` and `..`.
 
+`.` - Represents the current folder.
 
+`..` - Represent the folder one lever up.
+
+`|` - Send one command output into the next, example `ls -a | wc -l`
+
+`Path` - an address of a file or folder that comes after a command: the folder names in order, with `/` between them. Example: `ls -l /var/run/docker.sock`
+
+`Absolute path` - Starts at the very top of the system (called the root, `/`) and works from anywhere, whichever folder you are in.
+
+`Relative path` - Terminal looks inside the folder you're already in. (Doesn't start with `/`)
+
+`bin` - In Linux `bin` is short for binaries, which means programs you can run.
+
+`Command` - Is an action.
+
+`Flag` - Represented by `-` preceding a letter, changes the action of a command. 
+
+`Argument` - Represents a path
 
 ## Examples
 
