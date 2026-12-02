@@ -3,7 +3,7 @@
 ## Key Concepts
 
 - Commands are textual instructions that tell and OS what to do. That can be entered in the terminal and are case sensitive. They have various options and arguments to modify their behavior and every command has instruction via a manual.
-- Point 2
+- Least Privilege rule, use the lowest level of access needed to make a change and only use `sudo` when it genuinely and necessarily needs it.
 
 ## Commands
 
@@ -19,7 +19,7 @@
 
 `rmdir` - Removes a directory within the current directory.
 
-`rm` - To remove whatever you want to remove.
+`rm` - To remove/delete.
 
 `touch` - To create something such as a file.
 
@@ -27,11 +27,25 @@
 
 `mv` - To move files.
 
-`cat` - `Concentrate` - To concentrate the contents of a file and read it quickly.
+`cat` - `Concatenate` - Makes the contents of a file easily readable. Refuses with directories.
 
 `cp` - To copy files from the current directory into a different directory.
 
 `man` - The manual command, used with an argument, gives all the necessary information regarding a specific command. Example `man ls` gives all the information on `ls`.
+
+`..` - To move one level up in a directory.
+
+`sudo` - Admin command bypasses permission denied.
+
+`touch` -  Creates a empty file if it didn't previously exist within a directory, or it modifies the last time it was edited/touched.
+
+`echo` - Prints exact text onto the terminal.
+
+`>` - Send the output of any command, whatever it normally prints on screen into a file instead. This replaces the original body of text which the directed output.
+
+`>>` - Send the output of any command, whatever it normally prints on screen into a file instead. This appends (adds at the end) the directed text to the original body of text.
+
+`grep` - Used to search specific patterns/content within a file.
 
 ## Examples
 
