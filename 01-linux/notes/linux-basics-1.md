@@ -38,7 +38,7 @@
 
 `Command` - Is an action.
 
-`Flag` - Represented by `-` preceding a letter, changes the action of a command.
+`Flag/Option` - Represented by `-` preceding a letter, changes the action of a command.
 
 `Argument` - What the command works on: its target.
 
