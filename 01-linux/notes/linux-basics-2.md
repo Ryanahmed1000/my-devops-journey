@@ -1,4 +1,4 @@
-# Topic Name
+# Linux Basics 2
 
 ## Key Concepts
 
@@ -17,7 +17,7 @@
 
 `mkdir` - Makes a directory within the current directory.
 
-`rmdir` - Removes a directory within the current directory.
+`rmdir` - Removes a directory within the current directory. Only removes empty directories.
 
 `rm` - To remove/delete.
 
@@ -35,7 +35,7 @@
 
 `..` - To move one level up in a directory.
 
-`sudo` - Admin command bypasses permission denied.
+`sudo` - Runs a command as root, so anything is creates is owned by root..
 
 `touch` -  Creates a empty file if it didn't previously exist within a directory, or it modifies the last time it was edited/touched.
 
