@@ -9,7 +9,7 @@
 
 - `curl -v "GitHub Link"` - My terminal sends a a Client Hello, Server either replies Hello, or nothing is responded.
 
-- `WSL --shutdwon` - Must be entered in Powershell, turns off the WSL virtual machine.
+- `WSL --shutdown` - Must be entered in Powershell, turns off the WSL virtual machine.
 
 ## Examples
 
