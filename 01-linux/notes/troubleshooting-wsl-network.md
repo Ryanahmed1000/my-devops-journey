@@ -23,6 +23,6 @@ When I commit my changes, I am able to save them locally but when I try to push 
 
  I then type `curl -v "GitHub Link"` in my terminal to send a Client Hello, and if the network is broken, the server never replies. Thats how I confirm the network issue.
 
- In order to fix this WSL issue, I open Powershell, and enter `WSL --shutdown`. This command line turns off the WSL virtual machine in windows and when I reboot it, a new network connections is established. 
+ In order to fix this WSL issue, I open Powershell, and enter `WSL --shutdown`. This command line turns off the WSL virtual machine in windows and when I reboot it, a new network connections is established.
 
  Thereafter, I type again `curl -v "GitHub Link"`, however, this time I receive  a Server Hello, confirming the re-established connection.
