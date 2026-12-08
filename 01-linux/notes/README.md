@@ -30,11 +30,15 @@ When creating a new note, you can use this structure:
 
 ## Your Notes
 
-- [Troubleshooting Docker permissions](troubleshooting-docker-permissions.md)
-- [Troubleshooting AWS cli instillation](troubleshooting-aws-cli-install.md)
-- [Troubleshooting WSL Network](troubleshooting-wsl-network.md)
-- [Types of Shells](types-of-shells.md)
 - [Linux Basics 1](linux-basics-1.md)
 - [Linux Basics 2](linux-basics-2.md)
 - [Linux Basics 3](linux-basics-3.md)
 - [Linux Basics 4](linux-basics-4.md)
+- [Linux Basics 5](linux-basics-5.md)
+- [Linux Essential File System Management Commands](linux-essential-file-managment-commands.md)
+- [Linux File System](linux-file-system.md)
+- [Troubleshooting AWS cli instillation](troubleshooting-aws-cli-install.md)
+- [Troubleshooting Docker permissions](troubleshooting-docker-permissions.md)
+- [Troubleshooting WSL Network](troubleshooting-wsl-network.md)
+- [Types of Shells](types-of-shells.md)
+- [Vim Text Editor](vim-text-editor.md)
