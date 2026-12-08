@@ -27,7 +27,7 @@
 
 `mv` - To move files.
 
-`cat` - `Concatenate` - Makes the contents of a file easily readable. Refuses with directories.
+`cat` - `Concatenate` - To combine file(s), read file input, combine output with input. Refuses with directories.
 
 `cp` - To copy files from the current directory into a different directory.
 
