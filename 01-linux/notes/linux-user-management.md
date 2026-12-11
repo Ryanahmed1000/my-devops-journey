@@ -19,6 +19,8 @@
 
 - `sudo deluser examplename sudo` - `deluser`q removes a user of group from the system. By making `sudo` the target argument, here it's removing the `sudo` group. if the target argument was the user name, it would delete the user.
 
+- `sudo gpasswd -d examplename sudo` - removes the user example name from the group.
+
 - `id` - Example `id examplename`, prints user and group information. When user is omitted uses active user.
 
 ## Examples
