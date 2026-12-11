@@ -30,6 +30,7 @@ When creating a new note, you can use this structure:
 
 ## Your Notes
 
+- [File Permissions](file-permissions.md)
 - [Linux Basics 1](linux-basics-1.md)
 - [Linux Basics 2](linux-basics-2.md)
 - [Linux Basics 3](linux-basics-3.md)
