@@ -30,6 +30,7 @@ When creating a new note, you can use this structure:
 
 ## Your Notes
 
+- [chmod Command: Symbolic and Numeric](chmod-command-symbolic-and-numeric.md)
 - [File Permissions](file-permissions.md)
 - [Linux Basics 1](linux-basics-1.md)
 - [Linux Basics 2](linux-basics-2.md)
@@ -39,6 +40,7 @@ When creating a new note, you can use this structure:
 - [Linux Essential File System Management Commands](linux-essential-file-managment-commands.md)
 - [Linux File System](linux-file-system.md)
 - [Linux User Management](linux-user-managment.md)
+- [Orphaned Files and fixes](orphaned-files-and-fixes.md)
 - [Root and Sudo commands](root-and-sudo-commands.md)
 - [Troubleshooting AWS cli instillation](troubleshooting-aws-cli-install.md)
 - [Troubleshooting Docker permissions](troubleshooting-docker-permissions.md)
