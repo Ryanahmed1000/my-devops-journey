@@ -30,7 +30,9 @@ When creating a new note, you can use this structure:
 
 ## Your Notes
 
+- [Changing File/Directories Ownership for Users & Groups](changing-file-dir-ownership-for-users-and-groups.md)
 - [chmod Command: Symbolic and Numeric](chmod-command-symbolic-and-numeric.md)
+- [Environment Variables](environment-variables.md)
 - [File Permissions](file-permissions.md)
 - [Linux Basics 1](linux-basics-1.md)
 - [Linux Basics 2](linux-basics-2.md)
@@ -42,6 +44,7 @@ When creating a new note, you can use this structure:
 - [Linux User Management](linux-user-managment.md)
 - [Orphaned Files and fixes](orphaned-files-and-fixes.md)
 - [Root and Sudo commands](root-and-sudo-commands.md)
+- [Standard Streams](standard-streams.md)
 - [Troubleshooting AWS cli instillation](troubleshooting-aws-cli-install.md)
 - [Troubleshooting Docker permissions](troubleshooting-docker-permissions.md)
 - [Troubleshooting WSL Network](troubleshooting-wsl-network.md)
