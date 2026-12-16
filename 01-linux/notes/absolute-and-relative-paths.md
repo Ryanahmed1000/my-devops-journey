@@ -6,7 +6,7 @@
 
 - Relative paths begin inside the directory you are currently in and are used for personal projects. They keep working when the whole project moves, to GitHub or another machine, because everything inside moves together.
 
-- A links path starts from the folder the file sits in.
+- A link's path starts from the folder the file sits in.
 
 ## Commands
 
@@ -16,7 +16,7 @@
 - `../..` - this means two levels above the current directory and every `..` added means another level above.
 - `../../03-git` - going up then down, reaches folders sideways.
 
-| Target is... | Path | Example from your repo |
+| Target is... | Path | Example from my repo |
 | --- | --- | --- |
 | in the same folder | just the name | `linux-basics-1.md` like in my current notes links |
 | in a folder below | the folder, then the name | `labs/user-lifecycle.md` |
