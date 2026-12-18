@@ -37,6 +37,7 @@ When creating a new note, you can use this structure:
 - [Creating a Script](creating-a-script.md)
 - [Environment Variables](environment-variables.md)
 - [File Permissions](file-permissions.md)
+- [Jobs Foreground and Background](jobs-foreground-and-background.md)
 - [Linux Basics 1](linux-basics-1.md)
 - [Linux Basics 2](linux-basics-2.md)
 - [Linux Basics 3](linux-basics-3.md)
